@@ -8,33 +8,34 @@
 I am a self-taught and highly motivated IT professional with over 3 years of hands-on experience in software development, IT systems management, and user support.  
 
 I specialize in building responsive web applications, managing IT infrastructure, and solving real-world technical problems. I enjoy creating efficient systems, improving user experience, and continuously learning new technologies.
+ I’m currently learning APIs & Flutter
 
----
+Languages and Tools:
+<p align="left">
 
-## 🛠️ Tech Stack
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45"/>
+<img width="45" alt="image" src="https://github.com/user-attachments/assets/1c09748a-a0af-44b8-9f19-e31a17fa4049" />
 
-### 💻 Frontend
-- HTML  
-- CSS  
-- Bootstrap  
-- WordPress
-  
-### 💻 Content Management System (CMS)   
-- WordPress
-   
-### ⚙️ Backend
-- PHP  
-- Laravel
-- API (currently learning)
-  
-### 📱 Mobile Development
-- Flutter *(currently learning)*  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45"/>
 
-### 🎨 Design & Media
-- Adobe Photoshop  
-- Adobe Illustrator  
-- Adobe Premiere Pro  
-- Adobe After Effects  
+<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45"/>
+<img src="https://cdn.worldvectorlogo.com/logos/xampp.svg" width="45"/>
+<img width="45" alt="image" src="https://github.com/user-attachments/assets/f7685ae9-fce3-48f9-950b-757801b2b337" />
+
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="45"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" width="45"/>
+<img src="https://cdn.worldvectorlogo.com/logos/adobe-photoshop-2.svg" width="45"/>
+<img width="45" alt="image" src="https://github.com/user-attachments/assets/f782834c-a2b9-412a-a4d3-3ccad6a79229" />
+<img width="45"  alt="image" src="https://github.com/user-attachments/assets/e3b5bf19-7d55-441c-8a3d-bd3518886420" />
+<img width="45" alt="image" src="https://github.com/user-attachments/assets/12896f9b-954d-4308-babb-6429488b4da2" />
+
+
+</p>
 
 ### 🧩 Other Skills
 - IT Support & Troubleshooting  
@@ -64,12 +65,16 @@ Built a room booking platform with user reservation features, admin dashboard, a
 ### 🌐 Real Clients Projects
 Designed and developed multiple responsive websites for tourism companies and small businesses using WordPress. Focused on performance, usability, and mobile responsiveness.
 
-https://www.moringitours.com/
-https://bamboosavannavillas.com/
-https://luso.solutions/
-https://bushlandsafaris.com/
-https://abdelzanzibartours.com/
-https://www.safaritoremember.com/
+<ul style="list-style:none; padding:0;">
+
+  <li>🔗 <a href="https://www.moringitours.com/" target="_blank">Moringi Tours</a></li>
+  <li>🔗 <a href="https://bamboosavannavillas.com/" target="_blank">Bamboo Savanna Villas</a></li>
+  <li>🔗 <a href="https://luso.solutions/" target="_blank">Luso Solutions</a></li>
+  <li>🔗 <a href="https://bushlandsafaris.com/" target="_blank">Bushland Safaris</a></li>
+  <li>🔗 <a href="https://abdelzanzibartours.com/" target="_blank">Abdel Zanzibar Tours</a></li>
+  <li>🔗 <a href="https://www.safaritoremember.com/" target="_blank">Safari To Remember</a></li>
+
+</ul>
 ---
 
 ## 💼 Professional Experience Highlights
