@@ -67,12 +67,12 @@ Designed and developed multiple responsive websites for tourism companies and sm
 
 <ul style="list-style:none; padding:0;">
 
-  <li>🔗 <a href="https://www.moringitours.com/" target="_blank">Moringi Tours</a></li>
+  <li>🔗 <a href="https://www.swahilisoftware.com/" target="_blank">Swahili Software</a></li>
   <li>🔗 <a href="https://bamboosavannavillas.com/" target="_blank">Bamboo Savanna Villas</a></li>
-  <li>🔗 <a href="https://luso.solutions/" target="_blank">Luso Solutions</a></li>
+  <li>🔗 <a href="https://orlandocottages.co.tz/" target="_blank">Orlando Cottages</a></li>
   <li>🔗 <a href="https://bushlandsafaris.com/" target="_blank">Bushland Safaris</a></li>
-  <li>🔗 <a href="https://abdelzanzibartours.com/" target="_blank">Abdel Zanzibar Tours</a></li>
-  <li>🔗 <a href="https://www.safaritoremember.com/" target="_blank">Safari To Remember</a></li>
+  <li>🔗 <a href="https://azzaafricasafaris.com/" target="_blank">Azza Africa Safaris</a></li>
+  <!-- <li>🔗 <a href="https://www.safaritoremember.com/" target="_blank">Safari To Remember</a></li> -->
 
 </ul>
 ---
